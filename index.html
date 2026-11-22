@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hanna Mariyam Thomas | Undergraduate Student, Programming & Cybersecurity</title>
+<meta name="description" content="Portfolio of Hanna Mariyam Thomas, a second-year undergraduate at Rajagiri College of Social Sciences learning programming, databases and cybersecurity.">
+<meta name="author" content="Hanna Mariyam Thomas">
+<meta name="theme-color" content="#100B0D">
+<meta property="og:title" content="Hanna Mariyam Thomas | Portfolio">
+<meta property="og:description" content="Second-year undergraduate building skills in programming, databases and cybersecurity.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#100B0D; --burgundy:#4A101D; --wine:#681C2B; --maroon:#2B171C; --ivory:#E8E0DF;
+  --muted:#b3a7a7; --line:rgba(232,224,223,.14);
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--bg);color:var(--ivory);font:400 1.05rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ivory);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ivory);color:var(--bg);padding:.5rem 1rem;z-index:100}
+.skip:focus{left:8px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0}
+h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:2.5rem}
+p{margin:0 0 1rem;max-width:62ch}
+section{padding:clamp(4.5rem,10vw,8rem) 0}
+.wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
+
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(16,11,13,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:var(--serif);font-size:1.5rem;font-style:italic;text-decoration:none;letter-spacing:.02em}
+nav ul{display:flex;gap:2rem;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-size:.92rem;color:var(--muted);transition:color .2s;padding:.4rem 0;border-bottom:1px solid transparent}
+nav ul a:hover,nav ul a.active{color:var(--ivory);border-color:var(--wine)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--ivory);padding:.45rem .9rem;font:inherit;font-size:.9rem;cursor:pointer}
+@media(max-width:760px){
+  .menu-btn{display:block}
+  nav ul{position:absolute;top:calc(64px + env(safe-area-inset-top,0px));left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);display:none}
+  nav ul.open{display:flex}
+  nav ul a{display:block;padding:1rem 1.25rem;border:0}
+}
+
+/* hero */
+#home{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:7rem}
+#home::before{content:"";position:absolute;right:-12vw;top:50%;width:min(62vw,640px);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,var(--wine) 0%,var(--burgundy) 45%,rgba(43,23,28,.4) 70%,transparent 72%);opacity:.55;box-shadow:inset -40px -30px 90px rgba(16,11,13,.85)}
+#home::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 25%,transparent 80%),linear-gradient(0deg,var(--bg),transparent 25%);pointer-events:none}
+.hero{position:relative;z-index:1}
+.hero .role{color:var(--muted);margin-bottom:1.5rem;padding-left:1.1rem;border-left:1px solid var(--wine)}
+.hero h1{font-size:clamp(3.4rem,11vw,8rem);letter-spacing:-.01em;font-weight:400}
+.hero h1 span{display:block;font-style:italic;color:#d8c4c4}
+.tagline{font-family:var(--serif);font-size:clamp(1.3rem,2.6vw,1.8rem);font-style:italic;color:var(--ivory);margin:2rem 0 1rem;max-width:30ch}
+.intro{color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.2rem}
+.btn{display:inline-block;text-decoration:none;padding:.85rem 1.7rem;border:1px solid var(--wine);font:500 .95rem var(--sans);cursor:pointer;color:var(--ivory);background:transparent;transition:background .25s,border-color .25s}
+.btn.primary{background:linear-gradient(135deg,var(--wine),var(--burgundy))}
+.btn:hover{background:var(--burgundy);border-color:var(--ivory)}
+.hero>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero>*:nth-child(2){animation-delay:.12s}.hero>*:nth-child(3){animation-delay:.24s}.hero>*:nth-child(4){animation-delay:.36s}.hero>*:nth-child(5){animation-delay:.48s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.quote{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.3;font-style:italic;padding-left:1.5rem;border-left:1px solid var(--wine)}
+@media(max-width:800px){.about{grid-template-columns:1fr}}
+
+/* timeline */
+.timeline{position:relative;margin-left:.5rem;padding-left:2.2rem;border-left:1px solid var(--line)}
+.tl{position:relative;padding-bottom:2.6rem}
+.tl:last-child{padding-bottom:0}
+.tl::before{content:"";position:absolute;left:calc(-2.2rem - 5px);top:.6rem;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--wine)}
+.tl.now::before{background:var(--wine)}
+.tl h3{font-size:1.7rem}
+.tl .meta{color:var(--muted);font-size:.92rem;margin-bottom:.4rem}
+
+/* cards */
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{padding:1.8rem;border:1px solid var(--line);background:linear-gradient(160deg,var(--maroon),rgba(43,23,28,.25));box-shadow:0 18px 40px -26px rgba(0,0,0,.9);transition:border-color .3s}
+.card:hover{border-color:var(--wine)}
+.card h3{font-size:1.8rem;margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.95rem;margin:0}
+.skill .mark{font-family:var(--serif);font-size:2.6rem;color:var(--wine);line-height:1;margin-bottom:1rem;font-style:italic}
+.note{color:var(--muted);margin-top:1.5rem;font-size:.95rem}
+
+/* certs */
+.cert{display:grid;grid-template-columns:1.3fr 1fr;gap:1.25rem}
+.cert .card{background:linear-gradient(150deg,var(--burgundy),var(--maroon))}
+.slot{display:flex;align-items:center;justify-content:center;text-align:center;min-height:200px;border:1px dashed rgba(232,224,223,.28);color:var(--muted);padding:1.5rem;font-size:.95rem}
+.slot a{color:var(--ivory)}
+@media(max-width:800px){.cert{grid-template-columns:1fr}}
+.more{margin-top:1.25rem}
+
+/* interests */
+.tags{display:flex;flex-wrap:wrap;gap:.8rem}
+.tags li{list-style:none;padding:.7rem 1.4rem;border:1px solid var(--wine);font-family:var(--serif);font-size:1.35rem;background:rgba(74,16,29,.25)}
+.tags li:first-child{background:var(--burgundy)}
+.tags{margin:0;padding:0}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,6vw,5rem)}
+.links{list-style:none;margin:2rem 0 0;padding:0}
+.links li{border-top:1px solid var(--line)}
+.links li:last-child{border-bottom:1px solid var(--line)}
+.links a{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;text-decoration:none;transition:padding .25s,color .25s;word-break:break-all}
+.links a:hover{padding-left:.6rem;color:#fff}
+.links small{color:var(--muted);font-size:.9rem;word-break:normal}
+form{display:grid;gap:1.1rem}
+label{display:grid;gap:.4rem;font-size:.92rem;color:var(--muted)}
+input,textarea{font:inherit;color:var(--ivory);background:rgba(43,23,28,.55);border:1px solid var(--line);padding:.85rem 1rem;width:100%;border-radius:0}
+input:focus,textarea:focus{outline:none;border-color:var(--ivory)}
+textarea{min-height:140px;resize:vertical}
+.status{min-height:1.4rem;color:var(--muted);font-size:.92rem;margin:0}
+@media(max-width:800px){.contact{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+#top{position:fixed;right:max(1.25rem,env(safe-area-inset-right,0px));bottom:calc(1.25rem + env(safe-area-inset-bottom,0px));width:46px;height:46px;border:1px solid var(--wine);background:var(--burgundy);color:var(--ivory);font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}
+#top.show{opacity:1;pointer-events:auto}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#home">Hanna M. Thomas</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section id="home">
+  <div class="wrap hero">
+    <p class="role">Second-year undergraduate, Rajagiri College of Social Sciences</p>
+    <h1>Hanna Mariyam <span>Thomas</span></h1>
+    <p class="tagline">Learning how systems work, and how to keep them safe.</p>
+    <p class="intro">I’m a technology-minded student building a foundation in programming and databases, with a growing focus on cybersecurity.</p>
+    <div class="actions">
+      <a class="btn primary" href="#about">Explore my profile</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="reveal">
+      <h2>About me</h2>
+      <p class="quote">A student who keeps learning, and keeps building.</p>
+    </div>
+    <div class="reveal">
+      <p>I’m in my second year of an undergraduate degree at Rajagiri College of Social Sciences. I did my schooling up to Grade 10 in the UAE, then moved to India for Grades 11 and 12 at St. Paul’s International School.</p>
+      <p>Growing up across two countries taught me to adapt quickly and to learn in new environments. Today that curiosity is aimed at technology: writing code in C, Java and Python, understanding how databases are designed, and learning the basics of cybersecurity.</p>
+      <p>I’m still early in my journey, and I’m looking forward to the projects ahead.</p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2 class="reveal">Education</h2>
+    <div class="timeline reveal">
+      <div class="tl now">
+        <p class="meta">Currently in second year</p>
+        <h3>Undergraduate degree</h3>
+        <p>Rajagiri College of Social Sciences</p>
+      </div>
+      <div class="tl">
+        <p class="meta">Grades 11 and 12</p>
+        <h3>St. Paul’s International School</h3>
+        <p>India</p>
+      </div>
+      <div class="tl">
+        <p class="meta">Up to Grade 10</p>
+        <h3>Schooling in the UAE</h3>
+        <p>Completed my early education in the United Arab Emirates.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="reveal">Technical skills</h2>
+    <div class="grid reveal">
+      <article class="card skill"><div class="mark" aria-hidden="true">C</div><h3>C programming</h3><p>Core programming concepts and problem solving.</p></article>
+      <article class="card skill"><div class="mark" aria-hidden="true">J</div><h3>Java</h3><p>Object-oriented programming fundamentals.</p></article>
+      <article class="card skill"><div class="mark" aria-hidden="true">Py</div><h3>Python</h3><p>Scripting and general-purpose programming.</p></article>
+      <article class="card skill"><div class="mark" aria-hidden="true">Db</div><h3>DBMS</h3><p>Database management systems and how data is organised.</p></article>
+    </div>
+    <p class="note reveal">Skills I’m actively learning and practising.</p>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <h2 class="reveal">Certifications</h2>
+    <div class="cert reveal">
+      <article class="card">
+        <h3>Grant Thornton: Cybersecurity Basic Course</h3>
+        <p>I completed two classes in this introductory cybersecurity course and received course completion certificates. It was my first structured step into the field.</p>
+      </article>
+      <div class="slot">Certificate image or link goes here.<br>Add it by editing this block.</div>
+    </div>
+    <div class="slot more reveal" style="min-height:90px">Future certifications can be added here as new cards.</div>
+  </div>
+</section>
+
+<section id="interests">
+  <div class="wrap">
+    <h2 class="reveal">Areas of interest</h2>
+    <ul class="tags reveal">
+      <li>Cybersecurity</li>
+      <li>Programming</li>
+      <li>Software development</li>
+      <li>Database management</li>
+      <li>Emerging computing trends</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div class="reveal">
+      <h2>Contact</h2>
+      <p>Whether you’re a recruiter, a professional in the field or a fellow student, I’d be glad to hear from you.</p>
+      <ul class="links">
+        <li><a href="mailto:hannuthomas44@gmail.com"><span>hannuthomas44@gmail.com</span><small>Email</small></a></li>
+        <li><a href="https://www.linkedin.com/in/hanna-thomas-628a4837a" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><small>Opens in a new tab</small></a></li>
+        <li><a href="https://github.com/HannaMariyamThomas" target="_blank" rel="noopener noreferrer"><span>GitHub</span><small>Opens in a new tab</small></a></li>
+      </ul>
+    </div>
+    <form class="reveal" id="form" novalidate>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn primary" type="submit">Send message</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© <span id="yr">2026</span> Hanna Mariyam Thomas</span><span>Always learning.</span></div>
+</footer>
+<button id="top" aria-label="Back to top">↑</button>
+
+<script>
+(function(){
+  var btn=document.querySelector('.menu-btn'),menu=document.getElementById('menu');
+  btn.addEventListener('click',function(){var o=menu.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+
+  var top=document.getElementById('top');
+  top.addEventListener('click',function(){window.scrollTo({top:0})});
+  window.addEventListener('scroll',function(){top.classList.toggle('show',window.scrollY>600)},{passive:true});
+
+  var links=[].slice.call(menu.querySelectorAll('a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  if('IntersectionObserver' in window){
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el)});
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=secs.indexOf(e.target);links.forEach(function(l,j){l.classList.toggle('active',i===j)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){if(s)so.observe(s)});
+  }else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  var form=document.getElementById('form'),st=document.getElementById('status');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){st.textContent='Please fill in your name, a valid email and a message.';return}
+    var d=new FormData(form);
+    var body='From: '+d.get('name')+' ('+d.get('email')+')\n\n'+d.get('message');
+    window.location.href='mailto:hannuthomas44@gmail.com?subject='+encodeURIComponent('Portfolio message from '+d.get('name'))+'&body='+encodeURIComponent(body);
+    st.textContent='Opening your email app with the message ready to send.';
+  });
+})();
+</script>
+</body>
+</html>
